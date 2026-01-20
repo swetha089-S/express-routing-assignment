@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "swetha",
+      "email": "swetha@gmail.com"
+    }
+  ],
+  "todos": [
+    {
+      "id": 101,
+      "title": "Learn Express",
+      "completed": false
+    }
+  ]
+}
